@@ -6,6 +6,7 @@ export function drawMenuPage(mainContent) {
   drawMainCourse(menuContainer);
   drawDesserts(menuContainer);
   drawBeverages(menuContainer);
+  drawBeveragesDisclaimer(menuContainer);
   mainContent.appendChild(menuContainer);
 }
 
@@ -372,15 +373,24 @@ function drawBeverages(menuContainer) {
 
     cardsContainer.appendChild(card);
   });
-  const beveragesDisclaimer = document.createElement("p");
-  beveragesDisclaimer.classList.add("menu-disclaimer");
-
-  beveragesDisclaimer.textContent =
-    "NebulaFresh™ Water hydration guarantee valid in select star systems only. Cygnus X-1 not included. Prices subject to change based on current galactic inflation rates. Event Horizon Eatery reserves the right to adjust pricing without notice, reason, or remorse.";
 
   beveragesSection.appendChild(beveragesTitle);
   beveragesSection.appendChild(cardsContainer);
-  beveragesSection.appendChild(beveragesDisclaimer);
-
   menuContainer.appendChild(beveragesSection);
+}
+
+function drawBeveragesDisclaimer(menuContainer) {
+  const beveragesDisclaimer = document.createElement("section");
+  beveragesDisclaimer.classList.add("menu-disclaimer");
+
+  const disclaimerTitle = document.createElement("h2");
+  disclaimerTitle.textContent = "Note:";
+  const beveragesParagraph = document.createElement("p");
+  beveragesParagraph.textContent =
+    "NebulaFresh™ Water hydration guarantee valid in select star systems only. Cygnus X-1 not included. Prices subject to change based on current galactic inflation rates. Event Horizon Eatery reserves the right to adjust pricing without notice, reason, or remorse.";
+
+  beveragesDisclaimer.appendChild(disclaimerTitle);
+  beveragesDisclaimer.appendChild(beveragesParagraph);
+
+  menuContainer.appendChild(beveragesDisclaimer);
 }

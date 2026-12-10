@@ -261,19 +261,6 @@ body {
   font-weight: bold;
 }
 
-/* Beverage Disclaimer */
-
-.menu-disclaimer {
-  margin-top: var(--space-lg);
-  padding: var(--space-md);
-  border-top: 1px solid var(--border);
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  font-style: italic;
-  line-height: 1.6;
-  text-align: center;
-}
-
 /*ABOUT US*/
 
 .about-section {
@@ -314,7 +301,8 @@ body {
 
 .story-section h2,
 .details-section h2,
-.disclaimer-section h2 {
+.disclaimer-section h2,
+.menu-disclaimer h2 {
   margin-bottom: var(--space-md);
   color: var(--gold);
 }
@@ -361,14 +349,16 @@ body {
 
 /* Disclaimer */
 
-.disclaimer-section {
+.disclaimer-section,
+.menu-disclaimer {
   margin-top: var(--space-lg);
   padding: var(--space-md);
   border: 1px solid var(--border);
   background-color: var(--surface);
 }
 
-.disclaimer-section p {
+.disclaimer-section p,
+.menu-disclaimer p {
   margin: 0;
   color: var(--text-muted);
   font-size: 0.9rem;
