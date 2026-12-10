@@ -1,5 +1,6 @@
 import { drawHomePage } from "./modules/home.js";
 import { drawAboutUs } from "./modules/aboutus.js";
+import { drawMenuPage } from "./modules/menu.js";
 
 const mainContent = document.querySelector("#content");
 
@@ -18,6 +19,7 @@ function drawTabs(id) {
       drawHomePage(mainContent);
       break;
     case "menu-btn":
+      drawMenuPage(mainContent);
       break;
     case "about-btn":
       drawAboutUs(mainContent);
